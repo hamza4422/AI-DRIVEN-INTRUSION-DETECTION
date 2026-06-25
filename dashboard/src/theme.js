@@ -1,0 +1,26 @@
+export const C = {
+  bg:'#F0F4F8',surface:'#FFFFFF',surfaceAlt:'#F8FAFC',
+  sidebar:'#0F2744',sidebarHov:'#1A3A5C',topbar:'#FFFFFF',
+  textPrimary:'#0F2744',textSecondary:'#4A6080',textMuted:'#8A9BB0',
+  accent:'#1D6CE8',accentHov:'#1558C0',accentBg:'#EBF2FF',
+  danger:'#DC2626',dangerBg:'#FEF2F2',
+  warning:'#D97706',warnBg:'#FFFBEB',
+  success:'#16A34A',succBg:'#F0FDF4',
+  info:'#0284C7',infoBg:'#F0F9FF',
+  border:'#DDE3EC',borderAlt:'#C8D2DF',
+  chart:['#1D6CE8','#DC2626','#D97706','#16A34A','#7C3AED','#0284C7','#EA580C'],
+};
+export const BADGE={
+  critical:{bg:'#FEF2F2',color:'#991B1B',border:'#FCA5A5'},
+  high:{bg:'#FFF7ED',color:'#9A3412',border:'#FDBA74'},
+  medium:{bg:'#FFFBEB',color:'#92400E',border:'#FCD34D'},
+  low:{bg:'#F0FDF4',color:'#166534',border:'#86EFAC'},
+  open:{bg:'#FEF2F2',color:'#991B1B',border:'#FCA5A5'},
+  investigating:{bg:'#EFF6FF',color:'#1E40AF',border:'#93C5FD'},
+  resolved:{bg:'#F0FDF4',color:'#166534',border:'#86EFAC'},
+  false_positive:{bg:'#F8FAFC',color:'#475569',border:'#CBD5E1'},
+  human:{bg:'#F0FDF4',color:'#166534',border:'#86EFAC'},
+  bot:{bg:'#FFFBEB',color:'#92400E',border:'#FCD34D'},
+  scanner:{bg:'#FEF2F2',color:'#991B1B',border:'#FCA5A5'},
+  unknown:{bg:'#F8FAFC',color:'#475569',border:'#CBD5E1'},
+};
